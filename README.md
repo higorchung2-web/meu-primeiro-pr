@@ -4,7 +4,7 @@ Este é um repositório de prática para aprender o fluxo de Pull Requests no Gi
 
 ## Sobre
 
-Esse repositorio foi criado para eu praticar como criar branches, fazer commits e abrir Pull Requests.
+Esse repositório foi criado para eu praticar como criar branches, fazer commits e abrir Pull Requests.
 
 ## Como contribuir
 
